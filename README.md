@@ -13,7 +13,7 @@ This repository contains my solutions for [Advent of Code](https://adventofcode.
 | 5   |   ✓   |   ✓   | [Day05.kt](src/main/kotlin/day05/Day05.kt) |
 | 6   |        |        |                                            |
 | 7   |   ✓   |   ✓   | [Day07.py](src/main/kotlin/day07/Day07.py) |
-| 8   |        |        |                                            |
+| 8   |   ✓   |   ✓   | [Day08.kt](src/main/kotlin/day08/Day08.kt) |
 | 9   |        |        |                                            |
 | 10  |        |        |                                            |
 | 11  |        |        |                                            |
