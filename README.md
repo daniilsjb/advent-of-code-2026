@@ -11,10 +11,10 @@ This repository contains my solutions for [Advent of Code](https://adventofcode.
 | 3   |   ✓   |   ✓   | [Day03.kt](src/main/kotlin/day03/Day03.kt) |
 | 4   |   ✓   |   ✓   | [Day04.kt](src/main/kotlin/day04/Day04.kt) |
 | 5   |   ✓   |   ✓   | [Day05.kt](src/main/kotlin/day05/Day05.kt) |
-| 6   |   ✓   |       | [Day06.kt](src/main/kotlin/day06/Day06.kt) |
+| 6   |   ✓   |        | [Day06.kt](src/main/kotlin/day06/Day06.kt) |
 | 7   |   ✓   |   ✓   | [Day07.py](src/main/kotlin/day07/Day07.py) |
 | 8   |   ✓   |   ✓   | [Day08.kt](src/main/kotlin/day08/Day08.kt) |
 | 9   |        |        |                                            |
 | 10  |        |        |                                            |
-| 11  |        |        |                                            |
+| 11  |   ✓   |        | [Day11.kt](src/main/kotlin/day11/Day11.kt) |
 | 12  |        |        |                                            |
